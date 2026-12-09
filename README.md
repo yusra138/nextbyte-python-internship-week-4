@@ -65,4 +65,4 @@ Week4_Files_Exceptions_Modules/
 Through this week's tasks, I practiced handling files, managing exceptions, organizing Python code into reusable modules, and developing an interactive application.
 
 **Organization:** Nextbyte Studio  
-**Role:** Python Trainee
+**Role:** Python developer intern
