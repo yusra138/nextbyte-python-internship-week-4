@@ -1,1 +1,74 @@
+# Personal Expense Tracker
 
+**Nextbyte Studio – Python Internship**  
+**Week 4: Files, Exceptions & Modules**
+
+## Project Overview
+The Personal Expense Tracker is a Python-based application with an interactive GUI built using ipywidgets in Google Colab. It helps users record, manage, search, and track their daily expenses.
+
+## Features
+- Add new expenses with date, name, category, and amount.
+- View all recorded expenses.
+- Search expenses by name or category.
+- Delete expenses using their ID.
+- Calculate total spending and transaction count.
+- Store expense records in a CSV file.
+- Maintain an activity log in a text file.
+- Validate user input and handle common errors.
+
+## Technologies Used
+- Python
+- Google Colab
+- ipywidgets
+- CSV module
+- File Handling
+- Exception Handling
+- Python Modules
+
+## Project Structure
+
+```text
+Mini_Project_Expense_Tracker/
+│
+├── Expense_Tracker_GUI.ipynb
+├── expense_manager.py
+├── expenses.csv
+├── activity.txt
+├── README.md
+│
+└── screenshots/
+    ├── 01_expense tracker dashboard.png
+    ├── 02_add expenses.png
+    ├── 03_search expense.png
+    ├── 04_error handling.png
+    ├── 05_csv format.png
+    └── 06_activity log.png
+```
+
+## Files Description
+
+| File | Description |
+|---|---|
+| Expense_Tracker_GUI.ipynb | Main interactive application |
+| expense_manager.py | Functions for expense management |
+| expenses.csv | Stores expense records |
+| activity.txt | Stores activity history |
+| screenshots/ | Project screenshots |
+
+## How to Run
+1. Open `Expense_Tracker_GUI.ipynb` in Google Colab.
+2. Upload `expense_manager.py` to the Colab session if it is not already present.
+3. Run the notebook cells in order.
+4. Use the interactive dashboard to manage expenses.
+
+The CSV and activity log files are created and updated as the application is used.
+
+## Week 4 Learning Outcomes
+This project demonstrates:
+- Reading, writing, and appending files.
+- Working with CSV files.
+- Handling exceptions such as invalid values and missing files.
+- Organizing code into a separate Python module.
+- Building an interactive application using Python.
+
+**Developed as part of the Nextbyte Studio Python Internship.**
